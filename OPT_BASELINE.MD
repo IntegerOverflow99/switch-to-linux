@@ -20,11 +20,15 @@ Linux Mint is built on top of Ubuntu with a number of customizations that change
 
 To overgeneralize, most Linux distributions are built off a small handful of "base distros":
 
-- **_Debian_** - known for rock-solid stability and slow, versioned releases.
-- **_Ubuntu_** - technically itself based on Debian, but its popularity leads to many forks. Known for stability, good support and documentatiot, and slow, versioned releases.
-- **_Fedora_** - upstream community build of RHEL (Red Hat Enterprise Linux) - battle tested, known for stability, along with rolling releases for portions of the system where appropriate, and versioned releases for stability elsewhere.
-- **_Arch Linux_** - 100% community run distro, rolling releases, constantly on the bleeding edge. Maintains the AUR, a repository for user-generated software allowing for significantly faster release of new software.
+- **_Debian_** - known for rock-solid stability and conservative, versioned releases.
+- **_Ubuntu_** - based on Debian, but with more frequent releases. Known for stability, good support and documentation, and predictable versioned release cycles.
+- **_Fedora_** - upstream community distribution of RHEL (Red Hat Enterprise Linux). Known for stability and cutting-edge features, with versioned releases and some rolling-release components.
+- **_Arch Linux_** - 100% community-driven rolling release distro, always on the bleeding edge. Maintains the AUR (Arch User Repository), allowing rapid packaging of new software by the community.
 
 # So how the hell am I supposed to pick a distro?
 
-There is a lot of info to sort through to find what you might want.
+There is a lot of info to sort through to find what you might want. In my experience, the best thing to do is to just try one and if you find it doesn't work for you, switch to trying another.
+
+If you want a place to start making sense of the variety of distros - check out the [optional extra on picking a distro here.](./OPT_DISTRO.MD)
+
+Otherwise; take a look at what I reccomend you [start with here.](./DISTRO.MD)
