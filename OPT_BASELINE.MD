@@ -27,7 +27,7 @@ To overgeneralize, most Linux distributions are built off a small handful of "ba
 
 # So how the hell am I supposed to pick a distro?
 
-There is a lot of info to sort through to find what you might want. In my experience, the best thing to do is to just try one and if you find it doesn't work for you, switch to trying another.
+There is a lot of info to sort through to find what you might want. In my experience, the best thing to do is to just try one and if you find it doesn't work for you, switch to trying another - they all work well enough for general purpose computing.
 
 If you want a place to start making sense of the variety of distros - check out the [optional extra on picking a distro here.](./OPT_DISTRO.MD)
 

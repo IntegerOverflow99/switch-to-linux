@@ -3,4 +3,6 @@
 Two Axes:
 
 - DIY <-> IKEA Instructions <-> Batteries Included
-- Walled Garden <-> Blank Canvas (Guardrailed <-> Open Road)
+- Training Wheels <-> Footgun
+
+# Immutable Distro's
